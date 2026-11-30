@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codeaxee.github.io/antapexai/sitemap.xml

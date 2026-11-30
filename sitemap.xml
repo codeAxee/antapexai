@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://codeaxee.github.io/antapexai/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-offline-ai-chat-android.webp</image:loc></image:image>
+    <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-android-image-generation.webp</image:loc></image:image>
+    <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-android-chat-using-laptop-model.webp</image:loc></image:image>
+    <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-desktop-image-generator-windows.webp</image:loc></image:image>
+    <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-desktop-ai-agents-windows.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-chat-and-photo-question-poster.jpg</video:thumbnail_loc>
+      <video:title>AntapexAI Desktop walkthrough: chat and ask about a photo</video:title>
+      <video:description>Walkthrough made from real AntapexAI Desktop screenshots: chatting with Qwen3-4B on a Windows laptop, then asking the vision model a question about a food photo.</video:description>
+      <video:content_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-chat-and-photo-question.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-image-generator-poster.jpg</video:thumbnail_loc>
+      <video:title>AntapexAI Desktop walkthrough: create images on your laptop</video:title>
+      <video:description>Walkthrough made from real screenshots: generate an image on a Windows laptop, browse the history, open the viewer and edit a picture while keeping the original.</video:description>
+      <video:content_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-image-generator.mp4</video:content_loc>
+      <video:duration>18</video:duration>
+      <video:publication_date>2026-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-pair-phone-with-laptop-poster.jpg</video:thumbnail_loc>
+      <video:title>AntapexAI walkthrough: pair your phone with your laptop</video:title>
+      <video:description>Walkthrough made from real screenshots: scan the QR code on the phone, check the 6-digit code, approve the phone on the laptop, then chat from the phone with the laptop's model.</video:description>
+      <video:content_loc>https://codeaxee.github.io/antapexai/media/antapexai-pair-phone-with-laptop.mp4</video:content_loc>
+      <video:duration>18</video:duration>
+      <video:publication_date>2026-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-calories-from-food-photo-poster.jpg</video:thumbnail_loc>
+      <video:title>AntapexAI walkthrough: calories from a food photo</video:title>
+      <video:description>Walkthrough made from real screenshots: take a photo of a meal, the laptop analyses it, and you get a calorie and macro estimate tracked against your goals. Estimates, not medical advice.</video:description>
+      <video:content_loc>https://codeaxee.github.io/antapexai/media/antapexai-calories-from-food-photo.mp4</video:content_loc>
+      <video:duration>18</video:duration>
+      <video:publication_date>2026-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://codeaxee.github.io/antapexai/desktop/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-desktop-image-generator-windows.webp</image:loc></image:image>
+    <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-desktop-ai-agents-windows.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-chat-and-photo-question-poster.jpg</video:thumbnail_loc>
+      <video:title>AntapexAI Desktop walkthrough: chat and ask about a photo</video:title>
+      <video:description>Walkthrough made from real AntapexAI Desktop screenshots: chatting with Qwen3-4B on a Windows laptop, then asking the vision model a question about a food photo.</video:description>
+      <video:content_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-chat-and-photo-question.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-image-generator-poster.jpg</video:thumbnail_loc>
+      <video:title>AntapexAI Desktop walkthrough: create images on your laptop</video:title>
+      <video:description>Walkthrough made from real screenshots: generate an image on a Windows laptop, browse the history, open the viewer and edit a picture while keeping the original.</video:description>
+      <video:content_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-image-generator.mp4</video:content_loc>
+      <video:duration>18</video:duration>
+      <video:publication_date>2026-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-pair-phone-with-laptop-poster.jpg</video:thumbnail_loc>
+      <video:title>AntapexAI walkthrough: pair your phone with your laptop</video:title>
+      <video:description>Walkthrough made from real screenshots: scan the QR code on the phone, check the 6-digit code, approve the phone on the laptop, then chat from the phone with the laptop's model.</video:description>
+      <video:content_loc>https://codeaxee.github.io/antapexai/media/antapexai-pair-phone-with-laptop.mp4</video:content_loc>
+      <video:duration>18</video:duration>
+      <video:publication_date>2026-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>
