@@ -11,6 +11,16 @@
     <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-desktop-image-generator-windows.webp</image:loc></image:image>
     <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-desktop-ai-agents-windows.webp</image:loc></image:image>
     <video:video>
+      <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-full-walkthrough-phone-and-laptop-poster.jpg</video:thumbnail_loc>
+      <video:title>AntapexAI walkthrough: offline AI on your phone and laptop</video:title>
+      <video:description>Real screen recording of the AntapexAI apps: offline chat on an Android phone, then AntapexAI Desktop on a Windows laptop writes a video script and makes a narrated video with pictures and captions.</video:description>
+      <video:content_loc>https://codeaxee.github.io/antapexai/media/antapexai-full-walkthrough-phone-and-laptop.mp4</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/9Gxug4TGapw</video:player_loc>
+      <video:duration>117</video:duration>
+      <video:publication_date>2026-12-13</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-chat-and-photo-question-poster.jpg</video:thumbnail_loc>
       <video:title>AntapexAI Desktop walkthrough: chat and ask about a photo</video:title>
       <video:description>Walkthrough made from real AntapexAI Desktop screenshots: chatting with Qwen3-4B on a Windows laptop, then asking the vision model a question about a food photo.</video:description>
@@ -53,6 +63,16 @@
     <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-desktop-image-generator-windows.webp</image:loc></image:image>
     <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-desktop-ai-agents-windows.webp</image:loc></image:image>
     <video:video>
+      <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-full-walkthrough-phone-and-laptop-poster.jpg</video:thumbnail_loc>
+      <video:title>AntapexAI walkthrough: offline AI on your phone and laptop</video:title>
+      <video:description>Real screen recording of the AntapexAI apps: offline chat on an Android phone, then AntapexAI Desktop on a Windows laptop writes a video script and makes a narrated video with pictures and captions.</video:description>
+      <video:content_loc>https://codeaxee.github.io/antapexai/media/antapexai-full-walkthrough-phone-and-laptop.mp4</video:content_loc>
+      <video:player_loc>https://www.youtube.com/embed/9Gxug4TGapw</video:player_loc>
+      <video:duration>117</video:duration>
+      <video:publication_date>2026-12-13</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://codeaxee.github.io/antapexai/media/antapexai-desktop-chat-and-photo-question-poster.jpg</video:thumbnail_loc>
       <video:title>AntapexAI Desktop walkthrough: chat and ask about a photo</video:title>
       <video:description>Walkthrough made from real AntapexAI Desktop screenshots: chatting with Qwen3-4B on a Windows laptop, then asking the vision model a question about a food photo.</video:description>
@@ -79,5 +99,10 @@
       <video:publication_date>2026-11-29</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://codeaxee.github.io/antapexai/offline-ai-chat-android/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image><image:loc>https://codeaxee.github.io/antapexai/img/antapexai-offline-ai-chat-android.webp</image:loc></image:image>
   </url>
 </urlset>
