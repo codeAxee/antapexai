@@ -351,7 +351,8 @@ footer{border-top:1px solid var(--border);padding:40px 0;color:var(--dim);font-s
 .vid{margin:0}
 .vid video{width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--border);background:#0b0a12;display:block}
 .vid figcaption{font-size:14.5px;color:var(--dim);margin-top:8px}
-.crumbs{font-size:14px;color:var(--faint);margin-bottom:14px}.crumbs a{color:var(--dim)}.prose p,.prose li{color:var(--dim);font-size:16.5px}.prose ol,.prose ul{padding-left:22px;display:grid;gap:8px}.prose h3{margin:22px 0 8px;font-size:19px}.shot{margin-top:26px}</style>
+.crumbs{font-size:14px;color:var(--faint);margin-bottom:14px}.crumbs a{color:var(--dim)}.prose p,.prose li{color:var(--dim);font-size:16.5px}.prose ol,.prose ul{padding-left:22px;display:grid;gap:8px}.prose h3{margin:22px 0 8px;font-size:19px}.shot{margin-top:26px}.vid-main{grid-column:1/-1}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -414,6 +415,9 @@ footer{border-top:1px solid var(--border);padding:40px 0;color:var(--dim);font-s
       <div class="card"><h3>Ask about a photo</h3><p>Ask a question about a photo or a document and the laptop's vision model answers.</p></div>
       <div class="card"><h3>Calories from food photos</h3><p>Photograph a meal for a calorie and macro estimate, tracked against goals you set. Not medical advice.</p></div>
       <div class="card"><h3>Agents</h3><p>Ready-made agents: Ask about a photo, Receipts and expenses, and a Daily summary that can run on a schedule.</p></div>
+      <div class="card"><h3>New: Studio</h3><p>Write a script with the laptop's model and turn it into a narrated video with pictures and burned-in captions: a YouTube video (16:9), a Short (9:16) or a 5-second test clip.</p></div>
+      <div class="card"><h3>Video editor</h3><p>Edit a video on layers: video, voice, music, captions and script. Split clips, add text, undo and redo, then export an MP4.</p></div>
+      <div class="card"><h3>Scheduler</h3><p>Make scripts and videos on a schedule: once, daily, chosen days or every few hours. See videos made, video minutes and what is running now, and run, stop or pause it from your phone.</p></div>
       <div class="card"><h3>Phones and sync</h3><p>Pair your phone over Wi-Fi or USB. Chats sync between phone and laptop, and you can hide chats or lock the app with a PIN.</p></div>
     </div>
     <figure class="laptop shot"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -423,8 +427,11 @@ footer{border-top:1px solid var(--border);padding:40px 0;color:var(--dim);font-s
 
 <section id="videos" aria-labelledby="v-title">
   <div class="wrap">
-    <div class="head center"><div class="kicker">Walkthroughs</div><h2 id="v-title">See AntapexAI Desktop in action</h2><p class="sub">Short walkthroughs made from real screenshots. No sound.</p></div>
+    <div class="head center"><div class="kicker">Walkthroughs</div><h2 id="v-title">See AntapexAI Desktop in action</h2><p class="sub">A full walkthrough with the new Studio, then short silent clips of single features.</p></div>
     <div class="vids">
+<figure class="vid vid-main"><video playsinline preload="none" controls width="1280" height="720" poster="../media/antapexai-full-walkthrough-phone-and-laptop-poster.jpg" aria-label="AntapexAI full walkthrough: phone app and laptop Studio making a video">
+<source src="../media/antapexai-full-walkthrough-phone-and-laptop.mp4" type="video/mp4"></video>
+<figcaption>Full walkthrough (2 min, with music): chat, documents and search on the phone, then the laptop writes a script and makes a narrated video. <a href="https://youtu.be/9Gxug4TGapw" rel="noopener">Watch on YouTube</a></figcaption></figure>
 <figure class="vid"><video muted playsinline loop preload="none" controls width="1280" height="720" poster="../media/antapexai-desktop-chat-and-photo-question-poster.jpg" aria-label="AntapexAI Desktop walkthrough: chat and ask about a photo">
 <source data-src="../media/antapexai-desktop-chat-and-photo-question.webm" type="video/webm"><source data-src="../media/antapexai-desktop-chat-and-photo-question.mp4" type="video/mp4"></video>
 <figcaption>Walkthrough: chat and ask about a photo</figcaption></figure>
@@ -581,7 +588,7 @@ footer{border-top:1px solid var(--border);padding:40px 0;color:var(--dim);font-s
     note.textContent='AntapexAI is for Android phones and Windows laptops right now.';
   }
   // lazy videos: attach sources when near the viewport, play only while visible
-  var vids=[].slice.call(document.querySelectorAll('.vid video'));
+  var vids=[].slice.call(document.querySelectorAll('.vid:not(.vid-main) video'));
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function load(v){if(v.dataset.loaded)return;[].forEach.call(v.querySelectorAll('source'),function(s){s.src=s.dataset.src});v.load();v.dataset.loaded=1}
   if('IntersectionObserver' in window){

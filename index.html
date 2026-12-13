@@ -372,6 +372,7 @@ footer{border-top:1px solid var(--border);padding:40px 0;color:var(--dim);font-s
 .vid{margin:0}
 .vid video{width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--border);background:#0b0a12;display:block}
 .vid figcaption{font-size:14.5px;color:var(--dim);margin-top:8px}
+.vid-main{grid-column:1/-1}
 </style>
 </head>
 <body>
@@ -481,6 +482,8 @@ footer{border-top:1px solid var(--border);padding:40px 0;color:var(--dim);font-s
         <div class="card"><h3>Calories from food photos</h3><p>Photograph a meal for an estimate. Not medical advice.</p></div>
         <div class="card"><h3>Agents</h3><p>Ready-made helpers that run with your local models.</p></div>
         <div class="card"><h3>Chats sync</h3><p>Your chats sync between your phone and laptop.</p></div>
+        <div class="card"><h3>New: Studio</h3><p>The laptop writes a script and makes a narrated video with captions, offline.</p></div>
+        <div class="card"><h3>Videos on a schedule</h3><p>Once, daily or every few hours. Watch and control it from your phone.</p></div>
       </div>
     </div>
     <div class="grid2">
@@ -505,9 +508,12 @@ footer{border-top:1px solid var(--border);padding:40px 0;color:var(--dim);font-s
     <div class="head center">
       <div class="kicker">Walkthroughs</div>
       <h2 id="v-title">See it in action</h2>
-      <p class="sub">Short walkthroughs made from real screenshots of the apps. No sound.</p>
+      <p class="sub">A full walkthrough of the phone and laptop apps, then short silent clips of single features.</p>
     </div>
     <div class="vids">
+      <figure class="vid vid-main"><video playsinline preload="none" controls width="1280" height="720" poster="media/antapexai-full-walkthrough-phone-and-laptop-poster.jpg" aria-label="AntapexAI full walkthrough: phone app and laptop Studio making a video">
+<source src="media/antapexai-full-walkthrough-phone-and-laptop.mp4" type="video/mp4"></video>
+<figcaption>Full walkthrough (2 min, with music): chat, documents and search on the phone, then the laptop writes a script and makes a narrated video. <a href="https://youtu.be/9Gxug4TGapw" rel="noopener">Watch on YouTube</a></figcaption></figure>
       <figure class="vid">
         <video muted playsinline loop preload="none" controls width="1280" height="720" poster="media/antapexai-desktop-chat-and-photo-question-poster.jpg" aria-label="AntapexAI Desktop walkthrough: chat and ask about a photo">
           <source data-src="media/antapexai-desktop-chat-and-photo-question.webm" type="video/webm">
@@ -692,7 +698,7 @@ footer{border-top:1px solid var(--border);padding:40px 0;color:var(--dim);font-s
     note.textContent='AntapexAI is for Android phones and Windows laptops right now.';
   }
   // lazy videos: attach sources when near the viewport, play only while visible
-  var vids=[].slice.call(document.querySelectorAll('.vid video'));
+  var vids=[].slice.call(document.querySelectorAll('.vid:not(.vid-main) video'));
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function load(v){if(v.dataset.loaded)return;[].forEach.call(v.querySelectorAll('source'),function(s){s.src=s.dataset.src});v.load();v.dataset.loaded=1}
   if('IntersectionObserver' in window){
